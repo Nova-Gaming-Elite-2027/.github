@@ -10,8 +10,8 @@
 Nova Gaming Elite 2027 - top gaming software, boosters and performance tools - 2027 edition.
 
 ## Repositories
-- [Nova-Steam-2027](https://github.com/Nova-Gaming-Elite-2027/Nova-Steam-2027)
-- [Nova-Discord-Nitro-2027](https://github.com/Nova-Gaming-Elite-2027/Nova-Discord-Nitro-2027)
+- [Nova-Cyberpunk-2077-2027](https://github.com/Nova-Gaming-Elite-2027/Nova-Cyberpunk-2077-2027)
+- [Nova-Elden-Ring-2027](https://github.com/Nova-Gaming-Elite-2027/Nova-Elden-Ring-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
